@@ -38,4 +38,4 @@ Zero-bloat custom SMTP mailer with one-click provider presets, AES-256-CBC encry
 
 - Product Page: https://wpforgehub.com/product/smtp-mailer/
 - Documentation: https://wpforgehub.com/docs/
-- Support: support@wpforgehub.com
+- Support: [WPForgeHub Support Portal](https://wpforgehub.com/support/) & [GitHub Issues](https://github.com/WpForgeHub/forgehub-smtp-mailer/issues)
