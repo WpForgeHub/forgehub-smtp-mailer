@@ -1,0 +1,46 @@
+# Copyright (C) 2026 WPForgeHub
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ForgeHub SMTP Mailer 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wpforgehub.com\n"
+"POT-Creation-Date: 2026-11-27 01:25+0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
+"Last-Translator: WPForgeHub <support@wpforgehub.com>\n"
+"Language-Team: WPForgeHub <support@wpforgehub.com>\n"
+"X-Domain: forgehub-smtp-mailer\n"
+
+#: forgehub-smtp-mailer.php
+msgid "Settings"
+msgstr ""
+
+#: forgehub-smtp-mailer.php
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: includes/class-wpfh-smtp-admin.php
+msgid "ForgeHub SMTP Mailer"
+msgstr ""
+
+#: includes/class-wpfh-smtp-admin.php
+msgid "SMTP Mailer"
+msgstr ""
+
+#: includes/class-wpfh-smtp-admin.php
+msgid "SMTP settings saved successfully."
+msgstr ""
+
+#: includes/class-wpfh-smtp-admin.php
+msgid "Save SMTP Settings"
+msgstr ""
+
+#: includes/class-wpfh-smtp-admin.php
+msgid "Test Connection"
+msgstr ""
+
+#: includes/class-wpfh-smtp-admin.php
+msgid "Send Test Email"
+msgstr ""

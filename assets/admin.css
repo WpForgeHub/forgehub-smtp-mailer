@@ -1,0 +1,384 @@
+/* ForgeHub SMTP Mailer Admin Styles — WCAG 2.1 AA High Contrast */
+.wpfh-smtp-wrap {
+	max-width: 1180px;
+	margin-top: 20px;
+	color: #0f172a;
+}
+
+.wpfh-smtp-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	gap: 16px;
+	background: #0f172a;
+	color: #f8fafc;
+	padding: 22px 26px;
+	border-radius: 12px;
+	margin-bottom: 18px;
+}
+
+.wpfh-smtp-header h1 {
+	color: #ffffff;
+	margin: 0 0 6px;
+	font-size: 24px;
+	font-weight: 700;
+	padding: 0;
+}
+
+.wpfh-smtp-subtitle {
+	margin: 0;
+	color: #cbd5e1;
+	font-size: 14px;
+}
+
+.wpfh-smtp-header-badges {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	flex-shrink: 0;
+}
+
+.wpfh-badge {
+	display: inline-block;
+	padding: 4px 10px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.03em;
+}
+
+.wpfh-badge-free {
+	background: #1e293b;
+	color: #e2e8f0;
+	border: 1px solid #475569;
+}
+
+.wpfh-badge-pro {
+	background: #047857;
+	color: #ffffff;
+}
+
+.wpfh-badge-ver {
+	background: #1e293b;
+	color: #34d399;
+	border: 1px solid #065f46;
+}
+
+.wpfh-smtp-summary-grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 14px;
+	margin-bottom: 18px;
+}
+
+.wpfh-summary-card {
+	background: #ffffff;
+	border: 1px solid #cbd5e1;
+	border-radius: 10px;
+	padding: 14px 18px;
+}
+
+.wpfh-summary-label {
+	display: block;
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #475569;
+	margin-bottom: 4px;
+}
+
+.wpfh-summary-value {
+	display: block;
+	font-size: 15px;
+	color: #0f172a;
+	word-break: break-word;
+}
+
+.wpfh-summary-value.is-ok {
+	color: #047857;
+}
+
+.wpfh-summary-value.is-warn {
+	color: #b91c1c;
+}
+
+.wpfh-summary-value.is-muted {
+	color: #334155;
+}
+
+.wpfh-smtp-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1.9fr) minmax(300px, 1fr);
+	gap: 18px;
+	align-items: start;
+}
+
+.wpfh-card {
+	background: #ffffff;
+	border: 1px solid #cbd5e1;
+	border-radius: 10px;
+	padding: 20px 22px;
+	margin-bottom: 18px;
+}
+
+.wpfh-card h2,
+.wpfh-card h3 {
+	margin: 0 0 12px;
+	color: #0f172a;
+	font-size: 17px;
+	font-weight: 700;
+}
+
+.wpfh-card-head {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 14px;
+}
+
+.wpfh-card-head h2 {
+	margin: 0;
+}
+
+.wpfh-grid-2 {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 14px;
+}
+
+.wpfh-field {
+	margin-bottom: 14px;
+}
+
+.wpfh-field .description {
+	color: #475569;
+	font-size: 12.5px;
+	margin-top: 4px;
+}
+
+.wpfh-label {
+	display: block;
+	font-weight: 600;
+	color: #0f172a;
+	margin-bottom: 5px;
+}
+
+.wpfh-field input[type="text"],
+.wpfh-field input[type="email"],
+.wpfh-field input[type="password"],
+.wpfh-field select,
+.wpfh-field textarea {
+	width: 100%;
+	max-width: 100%;
+	color: #0f172a;
+	background: #ffffff;
+	border: 1px solid #94a3b8;
+	border-radius: 6px;
+	padding: 6px 10px;
+}
+
+.wpfh-field input[type="number"].small-text {
+	width: 100px;
+	color: #0f172a;
+	background: #ffffff;
+	border: 1px solid #94a3b8;
+	border-radius: 6px;
+	padding: 6px 8px;
+}
+
+.wpfh-sub-check {
+	display: block;
+	margin-top: 6px;
+	font-size: 12.5px;
+	color: #334155;
+}
+
+.wpfh-preset-grid {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.wpfh-preset-btn {
+	background: #f8fafc;
+	color: #0f172a;
+	border: 1px solid #94a3b8;
+	border-radius: 6px;
+	padding: 6px 12px;
+	font-size: 13px;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.wpfh-preset-btn:hover {
+	background: #ecfdf5;
+	border-color: #047857;
+	color: #065f46;
+}
+
+.wpfh-preset-btn.is-active {
+	background: #047857;
+	border-color: #047857;
+	color: #ffffff;
+}
+
+.wpfh-btn-primary.button-primary {
+	background: #047857;
+	border-color: #065f46;
+	color: #ffffff;
+	font-weight: 600;
+	padding: 4px 18px;
+	height: auto;
+	line-height: 2;
+}
+
+.wpfh-btn-primary.button-primary:hover,
+.wpfh-btn-primary.button-primary:focus {
+	background: #065f46;
+	border-color: #064e3b;
+	color: #ffffff;
+}
+
+.wpfh-btn-secondary.button {
+	background: #f1f5f9;
+	border-color: #64748b;
+	color: #0f172a;
+	font-weight: 600;
+}
+
+.wpfh-btn-upgrade.button {
+	display: inline-block;
+	text-align: center;
+	background: #047857;
+	border-color: #065f46;
+	color: #ffffff;
+	font-weight: 700;
+	padding: 8px 16px;
+	height: auto;
+	border-radius: 6px;
+	text-decoration: none;
+}
+
+.wpfh-btn-upgrade.button:hover {
+	background: #065f46;
+	color: #ffffff;
+}
+
+.wpfh-btn-full {
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.wpfh-btn-danger-outline.button {
+	background: #ffffff;
+	border-color: #b91c1c;
+	color: #b91c1c;
+	font-weight: 600;
+}
+
+.wpfh-inline-result {
+	margin-top: 12px;
+	margin-bottom: 12px;
+	padding: 10px 14px;
+	border-radius: 6px;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.wpfh-inline-result.is-success {
+	background: #ecfdf5;
+	border: 1px solid #047857;
+	color: #065f46;
+}
+
+.wpfh-inline-result.is-error {
+	background: #fef2f2;
+	border: 1px solid #b91c1c;
+	color: #991b1b;
+}
+
+.wpfh-inline-result.is-loading {
+	background: #f1f5f9;
+	border: 1px solid #64748b;
+	color: #0f172a;
+}
+
+.wpfh-pro-upsell {
+	background: #f8fafc;
+	border: 1px solid #047857;
+}
+
+.wpfh-feature-list {
+	margin: 10px 0 16px 18px;
+	list-style: disc;
+	color: #1e293b;
+}
+
+.wpfh-feature-list li {
+	margin-bottom: 6px;
+	font-size: 13.5px;
+}
+
+.wpfh-divider {
+	border: 0;
+	border-top: 1px solid #e2e8f0;
+	margin: 16px 0;
+}
+
+.wpfh-inline-group {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+.wpfh-table-scroll {
+	overflow-x: auto;
+}
+
+.wpfh-status-pill {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 999px;
+	font-size: 11px;
+	font-weight: 700;
+}
+
+.wpfh-status-pill.is-sent,
+.wpfh-status-pill.is-fallback_sent {
+	background: #ecfdf5;
+	color: #065f46;
+	border: 1px solid #047857;
+}
+
+.wpfh-status-pill.is-failed {
+	background: #fef2f2;
+	color: #991b1b;
+	border: 1px solid #b91c1c;
+}
+
+.wpfh-log-error {
+	font-size: 12px;
+	color: #991b1b;
+	margin-top: 3px;
+}
+
+.wpfh-log-actions {
+	white-space: nowrap;
+	display: flex;
+	gap: 6px;
+}
+
+.wpfh-empty-state {
+	color: #334155;
+	margin: 6px 0;
+}
+
+@media (max-width: 960px) {
+	.wpfh-smtp-summary-grid,
+	.wpfh-smtp-layout,
+	.wpfh-grid-2 {
+		grid-template-columns: 1fr;
+	}
+}
