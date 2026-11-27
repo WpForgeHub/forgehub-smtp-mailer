@@ -28,6 +28,14 @@ Zero-bloat custom SMTP mailer with one-click provider presets, AES-256-CBC encry
 | Automatic Fallback SMTP Server Failover | — | ✅ |
 | Configurable Log Retention (7–365 Days) & Daily Cron Purge | — | ✅ |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub SMTP Mailer WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Upload `forgehub-smtp-mailer` to `/wp-content/plugins/`.
